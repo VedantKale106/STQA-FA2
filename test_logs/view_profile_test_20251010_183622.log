@@ -1,0 +1,110 @@
+2025-10-10 18:36:22 | INFO     | setup:270 | ================================================================================
+2025-10-10 18:36:22 | INFO     | setup:271 | STARTING TEST EXECUTION - Login & View Profile Page Test
+2025-10-10 18:36:22 | INFO     | setup:272 | ================================================================================
+2025-10-10 18:36:22 | INFO     | setup:275 | ⚙ Setting up WebDriver...
+2025-10-10 18:36:24 | INFO     | setup:308 | ✓ WebDriver initialized successfully
+2025-10-10 18:36:24 | INFO     | setup:309 | ✓ Browser: chrome 141.0.7390.76
+2025-10-10 18:36:24 | INFO     | setup:310 | ✓ Window size: 1552x832
+2025-10-10 18:36:24 | INFO     | check_download_readiness:247 | ✓ Created download directory: C:\Users\Vedant\Desktop\STQA-FA2\test_downloads
+2025-10-10 18:36:24 | INFO     | test_login:324 | 
+2025-10-10 18:36:24 | INFO     | test_login:325 | --------------------------------------------------------------------------------
+2025-10-10 18:36:24 | INFO     | test_login:326 | PREREQUISITE TEST: Login Authentication
+2025-10-10 18:36:24 | INFO     | test_login:327 | --------------------------------------------------------------------------------
+2025-10-10 18:36:24 | INFO     | test_login:331 | ➤ Navigating to: https://portfolioohub.vercel.app/login
+2025-10-10 18:36:24 | INFO     | test_login:333 | ✓ Page loaded - URL: https://portfolioohub.vercel.app/login
+2025-10-10 18:36:24 | INFO     | test_login:334 | ✓ Page title: Login
+2025-10-10 18:36:24 | DEBUG    | wait_for_page_load:216 | Waiting for page to load completely...
+2025-10-10 18:36:24 | DEBUG    | wait_for_page_load:219 | ✓ Page load complete
+2025-10-10 18:36:25 | INFO     | take_screenshot:110 | ✓ Screenshot saved: test_screenshots/01_login_page_loaded_20251010_183625.png
+2025-10-10 18:36:25 | INFO     | test_login:342 | ➤ Filling login credentials...
+2025-10-10 18:36:25 | INFO     | test_login:343 |   ├─ Email: john@gmail.com
+2025-10-10 18:36:25 | INFO     | test_login:344 |   └─ Password: ****
+2025-10-10 18:36:25 | DEBUG    | wait_and_find_element:121 | Waiting for element: name='email' (condition: visible)
+2025-10-10 18:36:25 | DEBUG    | wait_and_find_element:133 | ✓ Element found: name='email'
+2025-10-10 18:36:25 | DEBUG    | safe_send_keys:192 | Sending keys to 'Email field'
+2025-10-10 18:36:26 | DEBUG    | safe_send_keys:197 | ✓ Cleared existing text in 'Email field'
+2025-10-10 18:36:26 | INFO     | safe_send_keys:205 | ✓ Keys sent to 'Email field': john@gmail.com
+2025-10-10 18:36:26 | DEBUG    | wait_and_find_element:121 | Waiting for element: name='password' (condition: visible)
+2025-10-10 18:36:26 | DEBUG    | wait_and_find_element:133 | ✓ Element found: name='password'
+2025-10-10 18:36:26 | DEBUG    | safe_send_keys:192 | Sending keys to 'Password field'
+2025-10-10 18:36:26 | DEBUG    | safe_send_keys:197 | ✓ Cleared existing text in 'Password field'
+2025-10-10 18:36:26 | INFO     | safe_send_keys:205 | ✓ Keys sent to 'Password field': ********
+2025-10-10 18:36:26 | INFO     | take_screenshot:110 | ✓ Screenshot saved: test_screenshots/02_login_form_filled_20251010_183626.png
+2025-10-10 18:36:26 | INFO     | test_login:361 | ➤ Submitting login form...
+2025-10-10 18:36:26 | DEBUG    | wait_and_find_element:121 | Waiting for element: xpath='//button[@type='submit']' (condition: clickable)
+2025-10-10 18:36:26 | DEBUG    | wait_and_find_element:133 | ✓ Element found: xpath='//button[@type='submit']'
+2025-10-10 18:36:26 | DEBUG    | safe_click:148 | Attempting to click 'Login submit button' (attempt 1/3)
+2025-10-10 18:36:28 | INFO     | safe_click:156 | ✓ Successfully clicked: Login submit button
+2025-10-10 18:36:28 | INFO     | test_login:372 | ➤ Waiting for authentication...
+2025-10-10 18:36:30 | DEBUG    | wait_for_page_load:216 | Waiting for page to load completely...
+2025-10-10 18:36:30 | DEBUG    | wait_for_page_load:219 | ✓ Page load complete
+2025-10-10 18:36:30 | INFO     | test_login:378 | ✓ URL before login: https://portfolioohub.vercel.app/login
+2025-10-10 18:36:30 | INFO     | test_login:379 | ✓ URL after login: https://portfolioohub.vercel.app/home
+2025-10-10 18:36:30 | INFO     | take_screenshot:110 | ✓ Screenshot saved: test_screenshots/03_post_login_state_20251010_183630.png
+2025-10-10 18:36:30 | INFO     | test_login:385 | ✓ LOGIN SUCCESSFUL: Redirected from login page
+2025-10-10 18:36:30 | INFO     | test_view_profile_page:420 | 
+2025-10-10 18:36:30 | INFO     | test_view_profile_page:421 | --------------------------------------------------------------------------------
+2025-10-10 18:36:30 | INFO     | test_view_profile_page:422 | MAIN TEST: View Profile Page Validation
+2025-10-10 18:36:30 | INFO     | test_view_profile_page:423 | --------------------------------------------------------------------------------
+2025-10-10 18:36:30 | INFO     | test_view_profile_page:427 | ➤ Navigating to: https://portfolioohub.vercel.app/view_profile
+2025-10-10 18:36:33 | INFO     | test_view_profile_page:429 | ✓ Page loaded - URL: https://portfolioohub.vercel.app/view_profile
+2025-10-10 18:36:33 | INFO     | test_view_profile_page:430 | ✓ Page title: John Doe's Resume
+2025-10-10 18:36:33 | INFO     | test_view_profile_page:433 | ➤ Waiting for profile page to load completely...
+2025-10-10 18:36:35 | DEBUG    | wait_for_page_load:216 | Waiting for page to load completely...
+2025-10-10 18:36:35 | DEBUG    | wait_for_page_load:219 | ✓ Page load complete
+2025-10-10 18:36:35 | INFO     | take_screenshot:110 | ✓ Screenshot saved: test_screenshots/04_view_profile_page_loaded_20251010_183635.png
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:442 | ✓ Successfully navigated to profile page
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:454 | 
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:455 | ➤ CONTENT ANALYSIS: Scanning profile page elements
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:460 |   ├─ Page source length: 12456 characters
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:461 |   └─ Visible text length: 1680 characters
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:464 | 
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:465 | ➤ ELEMENT DETECTION: Searching for key components
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:470 | 
+2025-10-10 18:36:35 | INFO     | test_view_profile_page:471 |   [1] Resume Download Button:
+2025-10-10 18:37:05 | WARNING  | test_view_profile_page:504 |       ✗ No resume/download button found
+2025-10-10 18:37:05 | WARNING  | test_view_profile_page:505 |       Searched for keywords: ['resume', 'download', 'cv']
+2025-10-10 18:37:05 | INFO     | test_view_profile_page:509 | 
+2025-10-10 18:37:05 | INFO     | test_view_profile_page:510 |   [2] Profile Information:
+2025-10-10 18:37:05 | INFO     | test_view_profile_page:520 |       ✓ Found profile keywords: ['about']
+2025-10-10 18:37:05 | INFO     | test_view_profile_page:527 | 
+2025-10-10 18:37:05 | INFO     | test_view_profile_page:528 |   [3] Skills/Technologies Section:
+2025-10-10 18:37:05 | INFO     | test_view_profile_page:538 |       ✓ Found skills keywords: ['skills', 'expertise']
+2025-10-10 18:37:05 | INFO     | test_view_profile_page:545 | 
+2025-10-10 18:37:05 | INFO     | test_view_profile_page:546 |   [4] Additional Page Analysis:
+2025-10-10 18:37:10 | INFO     | test_view_profile_page:553 |       ├─ Buttons found: 1
+2025-10-10 18:37:10 | INFO     | test_view_profile_page:554 |       ├─ Links found: 8
+2025-10-10 18:37:10 | INFO     | test_view_profile_page:555 |       └─ Images found: 0
+2025-10-10 18:37:10 | INFO     | take_screenshot:110 | ✓ Screenshot saved: test_screenshots/05_profile_page_analyzed_20251010_183710.png
+2025-10-10 18:37:10 | INFO     | test_view_profile_page:566 | 
+2025-10-10 18:37:10 | INFO     | test_view_profile_page:567 | ➤ TEST OUTCOME:
+2025-10-10 18:37:10 | INFO     | test_view_profile_page:572 |   ├─ Elements found: 2/3
+2025-10-10 18:37:10 | INFO     | test_view_profile_page:573 |   ├─ Page accessible: True
+2025-10-10 18:37:10 | WARNING  | test_view_profile_page:581 |   ├─ Status: ⚠ PARTIAL PASS
+2025-10-10 18:37:10 | WARNING  | test_view_profile_page:582 |   └─ Profile page is accessible but some elements missing
+2025-10-10 18:37:10 | INFO     | teardown:604 | 
+2025-10-10 18:37:10 | INFO     | teardown:605 | --------------------------------------------------------------------------------
+2025-10-10 18:37:10 | INFO     | teardown:606 | TEARDOWN: Cleaning up resources
+2025-10-10 18:37:10 | INFO     | teardown:607 | --------------------------------------------------------------------------------
+2025-10-10 18:37:10 | INFO     | teardown:615 | ✓ Final URL: https://portfolioohub.vercel.app/view_profile
+2025-10-10 18:37:10 | INFO     | teardown:616 | ✓ Final page title: John Doe's Resume
+2025-10-10 18:37:10 | INFO     | take_screenshot:110 | ✓ Screenshot saved: test_screenshots/06_final_state_20251010_183710.png
+2025-10-10 18:37:10 | INFO     | teardown:624 | ⚙ Closing browser...
+2025-10-10 18:37:13 | INFO     | teardown:626 | ✓ Browser closed successfully
+2025-10-10 18:37:13 | INFO     | teardown:633 | 
+2025-10-10 18:37:13 | INFO     | teardown:634 | ================================================================================
+2025-10-10 18:37:13 | INFO     | teardown:635 | TEST EXECUTION SUMMARY
+2025-10-10 18:37:13 | INFO     | teardown:636 | ================================================================================
+2025-10-10 18:37:13 | INFO     | teardown:637 | Prerequisite - Login:            ✓ PASSED
+2025-10-10 18:37:13 | INFO     | teardown:638 | Main Test - Profile Page:        ✓ PASSED
+2025-10-10 18:37:13 | INFO     | teardown:641 | 
+2025-10-10 18:37:13 | INFO     | teardown:642 | Elements Detected:
+2025-10-10 18:37:13 | INFO     | teardown:643 |   ├─ Resume Button:              ✗ Not Found
+2025-10-10 18:37:13 | INFO     | teardown:644 |   ├─ Profile Information:        ✓ Found
+2025-10-10 18:37:13 | INFO     | teardown:645 |   └─ Skills Section:             ✓ Found
+2025-10-10 18:37:13 | INFO     | teardown:647 | --------------------------------------------------------------------------------
+2025-10-10 18:37:13 | INFO     | teardown:648 | Overall Status:                  ✓✓✓ ALL TESTS PASSED ✓✓✓
+2025-10-10 18:37:13 | INFO     | teardown:649 | ================================================================================
+2025-10-10 18:37:13 | INFO     | teardown:654 | 📄 Detailed logs saved to: C:\Users\Vedant\Desktop\STQA-FA2\test_logs\view_profile_test_20251010_183622.log
+2025-10-10 18:37:13 | INFO     | teardown:655 | 📷 Screenshots saved to: test_screenshots/
+2025-10-10 18:37:13 | INFO     | teardown:656 | 📥 Download directory: C:\Users\Vedant\Desktop\STQA-FA2\test_downloads/

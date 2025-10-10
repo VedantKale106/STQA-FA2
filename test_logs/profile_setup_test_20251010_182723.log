@@ -1,0 +1,98 @@
+2025-10-10 18:27:23 | INFO     | setup:240 | ================================================================================
+2025-10-10 18:27:23 | INFO     | setup:241 | STARTING TEST EXECUTION - Profile Setup Flow (Step 1)
+2025-10-10 18:27:23 | INFO     | setup:242 | ================================================================================
+2025-10-10 18:27:23 | INFO     | setup:245 | ⚙ Setting up WebDriver...
+2025-10-10 18:27:25 | INFO     | setup:269 | ✓ WebDriver initialized successfully
+2025-10-10 18:27:25 | INFO     | setup:270 | ✓ Browser: chrome 141.0.7390.76
+2025-10-10 18:27:25 | INFO     | test_login:281 | 
+2025-10-10 18:27:25 | INFO     | test_login:282 | --------------------------------------------------------------------------------
+2025-10-10 18:27:25 | INFO     | test_login:283 | PREREQUISITE TEST: Login Authentication
+2025-10-10 18:27:25 | INFO     | test_login:284 | --------------------------------------------------------------------------------
+2025-10-10 18:27:25 | INFO     | test_login:288 | ➤ Navigating to: https://portfolioohub.vercel.app/login
+2025-10-10 18:27:25 | INFO     | test_login:290 | ✓ Page loaded - URL: https://portfolioohub.vercel.app/login
+2025-10-10 18:27:25 | INFO     | test_login:291 | ✓ Page title: Login
+2025-10-10 18:27:26 | INFO     | take_screenshot:106 | ✓ Screenshot saved: test_screenshots/01_login_page_loaded_20251010_182726.png
+2025-10-10 18:27:26 | INFO     | test_login:298 | ➤ Filling login credentials...
+2025-10-10 18:27:26 | DEBUG    | wait_and_find_element:119 | Waiting for element: name='email' (condition: visible)
+2025-10-10 18:27:26 | DEBUG    | wait_and_find_element:131 | ✓ Element found: name='email'
+2025-10-10 18:27:26 | DEBUG    | safe_send_keys:190 | Sending keys to 'Email field'
+2025-10-10 18:27:27 | DEBUG    | safe_send_keys:195 | ✓ Cleared existing text in 'Email field'
+2025-10-10 18:27:27 | INFO     | safe_send_keys:204 | ✓ Keys sent to 'Email field': test@example.com
+2025-10-10 18:27:27 | DEBUG    | wait_and_find_element:119 | Waiting for element: name='password' (condition: visible)
+2025-10-10 18:27:27 | DEBUG    | wait_and_find_element:131 | ✓ Element found: name='password'
+2025-10-10 18:27:27 | DEBUG    | safe_send_keys:190 | Sending keys to 'Password field'
+2025-10-10 18:27:27 | DEBUG    | safe_send_keys:195 | ✓ Cleared existing text in 'Password field'
+2025-10-10 18:27:27 | INFO     | safe_send_keys:204 | ✓ Keys sent to 'Password field': samplepassword
+2025-10-10 18:27:27 | INFO     | take_screenshot:106 | ✓ Screenshot saved: test_screenshots/02_login_form_filled_20251010_182727.png
+2025-10-10 18:27:27 | INFO     | test_login:314 | ➤ Submitting login form...
+2025-10-10 18:27:27 | DEBUG    | wait_and_find_element:119 | Waiting for element: xpath='//button[@type='submit']' (condition: clickable)
+2025-10-10 18:27:27 | DEBUG    | wait_and_find_element:131 | ✓ Element found: xpath='//button[@type='submit']'
+2025-10-10 18:27:27 | DEBUG    | safe_click:146 | Attempting to click 'Login submit button' (attempt 1/3)
+2025-10-10 18:27:29 | INFO     | safe_click:154 | ✓ Successfully clicked: Login submit button
+2025-10-10 18:27:29 | INFO     | test_login:321 | ➤ Waiting for authentication...
+2025-10-10 18:27:32 | INFO     | test_login:326 | ✓ Post-login URL: https://portfolioohub.vercel.app/home
+2025-10-10 18:27:33 | INFO     | take_screenshot:106 | ✓ Screenshot saved: test_screenshots/03_post_login_state_20251010_182732.png
+2025-10-10 18:27:33 | INFO     | test_login:331 | ✓ LOGIN SUCCESSFUL: Redirected from login page
+2025-10-10 18:27:33 | INFO     | test_profile_setup_step1:364 | 
+2025-10-10 18:27:33 | INFO     | test_profile_setup_step1:365 | --------------------------------------------------------------------------------
+2025-10-10 18:27:33 | INFO     | test_profile_setup_step1:366 | MAIN TEST: Profile Setup - Step 1
+2025-10-10 18:27:33 | INFO     | test_profile_setup_step1:367 | --------------------------------------------------------------------------------
+2025-10-10 18:27:33 | INFO     | test_profile_setup_step1:371 | ➤ Navigating to: https://portfolioohub.vercel.app/step1
+2025-10-10 18:27:35 | INFO     | test_profile_setup_step1:373 | ✓ Page loaded - URL: https://portfolioohub.vercel.app/step1
+2025-10-10 18:27:35 | INFO     | test_profile_setup_step1:374 | ✓ Page title: Step 1
+2025-10-10 18:27:37 | INFO     | take_screenshot:106 | ✓ Screenshot saved: test_screenshots/04_step1_page_loaded_20251010_182737.png
+2025-10-10 18:27:37 | INFO     | test_profile_setup_step1:385 | ➤ Filling profile information...
+2025-10-10 18:27:37 | INFO     | test_profile_setup_step1:386 |   ├─ Name: Test User
+2025-10-10 18:27:37 | DEBUG    | wait_and_find_element:119 | Waiting for element: name='name' (condition: visible)
+2025-10-10 18:27:37 | DEBUG    | wait_and_find_element:131 | ✓ Element found: name='name'
+2025-10-10 18:27:37 | DEBUG    | safe_send_keys:190 | Sending keys to 'Name field'
+2025-10-10 18:27:37 | DEBUG    | safe_send_keys:195 | ✓ Cleared existing text in 'Name field'
+2025-10-10 18:27:37 | INFO     | safe_send_keys:204 | ✓ Keys sent to 'Name field': Test User
+2025-10-10 18:27:37 | INFO     | test_profile_setup_step1:393 |   ├─ About: About Test User
+2025-10-10 18:27:37 | DEBUG    | wait_and_find_element:119 | Waiting for element: name='about' (condition: visible)
+2025-10-10 18:27:37 | DEBUG    | wait_and_find_element:131 | ✓ Element found: name='about'
+2025-10-10 18:27:37 | DEBUG    | safe_send_keys:190 | Sending keys to 'About field'
+2025-10-10 18:27:37 | DEBUG    | safe_send_keys:195 | ✓ Cleared existing text in 'About field'
+2025-10-10 18:27:37 | INFO     | safe_send_keys:204 | ✓ Keys sent to 'About field': About Test User
+2025-10-10 18:27:37 | INFO     | test_profile_setup_step1:400 |   └─ Skills: Python, Selenium, Flask
+2025-10-10 18:27:37 | DEBUG    | wait_and_find_element:119 | Waiting for element: name='skills' (condition: visible)
+2025-10-10 18:27:37 | DEBUG    | wait_and_find_element:131 | ✓ Element found: name='skills'
+2025-10-10 18:27:37 | DEBUG    | safe_send_keys:190 | Sending keys to 'Skills field'
+2025-10-10 18:27:37 | DEBUG    | safe_send_keys:195 | ✓ Cleared existing text in 'Skills field'
+2025-10-10 18:27:37 | INFO     | safe_send_keys:204 | ✓ Keys sent to 'Skills field': Python, Selenium, Flask
+2025-10-10 18:27:38 | INFO     | take_screenshot:106 | ✓ Screenshot saved: test_screenshots/05_step1_form_filled_20251010_182737.png
+2025-10-10 18:27:38 | INFO     | test_profile_setup_step1:410 | ➤ Submitting Step 1 form...
+2025-10-10 18:27:38 | DEBUG    | wait_and_find_element:119 | Waiting for element: xpath='//button[@type='submit']' (condition: clickable)
+2025-10-10 18:27:38 | DEBUG    | wait_and_find_element:131 | ✓ Element found: xpath='//button[@type='submit']'
+2025-10-10 18:27:38 | DEBUG    | test_profile_setup_step1:417 | URL before submit: https://portfolioohub.vercel.app/step1
+2025-10-10 18:27:38 | DEBUG    | safe_click:146 | Attempting to click 'Step 1 submit button' (attempt 1/3)
+2025-10-10 18:27:38 | INFO     | safe_click:154 | ✓ Successfully clicked: Step 1 submit button
+2025-10-10 18:27:38 | INFO     | test_profile_setup_step1:422 | ➤ Waiting for redirect to Step 2...
+2025-10-10 18:27:41 | INFO     | test_profile_setup_step1:427 | ✓ Post-submission URL: https://portfolioohub.vercel.app/step2
+2025-10-10 18:27:41 | INFO     | take_screenshot:106 | ✓ Screenshot saved: test_screenshots/06_post_step1_submission_20251010_182741.png
+2025-10-10 18:27:41 | INFO     | test_profile_setup_step1:432 | ➤ Verifying redirect...
+2025-10-10 18:27:41 | INFO     | test_profile_setup_step1:434 | ✓ STEP 1 TEST PASSED: Successfully redirected to Step 2
+2025-10-10 18:27:41 | INFO     | test_profile_setup_step1:435 | ✓ Assertion verified: 'step2' found in URL
+2025-10-10 18:27:41 | INFO     | run:538 | 
+2025-10-10 18:27:41 | INFO     | run:539 | ================================================================================
+2025-10-10 18:27:41 | INFO     | run:540 | TEST EXECUTION SUMMARY
+2025-10-10 18:27:41 | INFO     | run:541 | ================================================================================
+2025-10-10 18:27:41 | INFO     | run:542 | Prerequisite - Login Test:      ✓ PASSED
+2025-10-10 18:27:41 | INFO     | run:543 | Main Test - Step 1 Setup:        ✓ PASSED
+2025-10-10 18:27:41 | INFO     | run:544 | --------------------------------------------------------------------------------
+2025-10-10 18:27:41 | INFO     | run:545 | Overall Status:                  ✓ PASSED
+2025-10-10 18:27:41 | INFO     | run:546 | ================================================================================
+2025-10-10 18:27:41 | INFO     | teardown:475 | 
+2025-10-10 18:27:41 | INFO     | teardown:476 | --------------------------------------------------------------------------------
+2025-10-10 18:27:41 | INFO     | teardown:477 | TEARDOWN: Cleaning up resources
+2025-10-10 18:27:41 | INFO     | teardown:478 | --------------------------------------------------------------------------------
+2025-10-10 18:27:41 | INFO     | teardown:486 | ✓ Final URL: https://portfolioohub.vercel.app/step2
+2025-10-10 18:27:41 | INFO     | teardown:487 | ✓ Final page title: Step 2
+2025-10-10 18:27:41 | INFO     | take_screenshot:106 | ✓ Screenshot saved: test_screenshots/07_final_state_20251010_182741.png
+2025-10-10 18:27:41 | INFO     | teardown:495 | ⚙ Closing browser...
+2025-10-10 18:27:44 | INFO     | teardown:497 | ✓ Browser closed successfully
+2025-10-10 18:27:44 | INFO     | teardown:504 | 
+2025-10-10 18:27:44 | INFO     | teardown:505 | ================================================================================
+2025-10-10 18:27:44 | INFO     | teardown:507 | TEST EXECUTION COMPLETED: ✓✓✓ ALL TESTS PASSED ✓✓✓
+2025-10-10 18:27:44 | INFO     | teardown:510 | ================================================================================
+2025-10-10 18:27:44 | INFO     | teardown:515 | 📄 Detailed logs saved to: C:\Users\Vedant\Desktop\STQA-FA2\test_logs\profile_setup_test_20251010_182723.log

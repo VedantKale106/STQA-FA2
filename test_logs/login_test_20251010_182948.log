@@ -1,0 +1,75 @@
+2025-10-10 18:29:48 | INFO     | setup:219 | ================================================================================
+2025-10-10 18:29:48 | INFO     | setup:220 | STARTING TEST EXECUTION - Login Authentication Test
+2025-10-10 18:29:48 | INFO     | setup:221 | ================================================================================
+2025-10-10 18:29:48 | INFO     | setup:224 | ⚙ Setting up WebDriver...
+2025-10-10 18:29:49 | INFO     | setup:248 | ✓ WebDriver initialized successfully
+2025-10-10 18:29:49 | INFO     | setup:249 | ✓ Browser: chrome 141.0.7390.76
+2025-10-10 18:29:49 | INFO     | setup:250 | ✓ Window size: 1552x832
+2025-10-10 18:29:49 | INFO     | test_login_flow:261 | 
+2025-10-10 18:29:49 | INFO     | test_login_flow:262 | --------------------------------------------------------------------------------
+2025-10-10 18:29:49 | INFO     | test_login_flow:263 | TEST: Login Authentication Flow
+2025-10-10 18:29:49 | INFO     | test_login_flow:264 | --------------------------------------------------------------------------------
+2025-10-10 18:29:49 | INFO     | test_login_flow:268 | ➤ STEP 1: Navigate to Login Page
+2025-10-10 18:29:49 | INFO     | test_login_flow:269 |   ├─ Target URL: https://portfolioohub.vercel.app/login
+2025-10-10 18:29:50 | INFO     | test_login_flow:271 |   ├─ Current URL: https://portfolioohub.vercel.app/login
+2025-10-10 18:29:50 | INFO     | test_login_flow:272 |   └─ Page title: Login
+2025-10-10 18:29:51 | INFO     | take_screenshot:103 | ✓ Screenshot saved: test_screenshots/01_login_page_loaded_20251010_182951.png
+2025-10-10 18:29:51 | INFO     | test_login_flow:280 | ✓ Successfully navigated to login page
+2025-10-10 18:29:51 | INFO     | test_login_flow:285 | 
+2025-10-10 18:29:51 | INFO     | test_login_flow:286 | ➤ STEP 2: Enter Login Credentials
+2025-10-10 18:29:51 | INFO     | test_login_flow:287 |   ├─ Email: test@example.com
+2025-10-10 18:29:51 | INFO     | test_login_flow:288 |   └─ Password: **************
+2025-10-10 18:29:51 | DEBUG    | wait_and_find_element:114 | Waiting for element: name='email' (condition: visible)
+2025-10-10 18:29:51 | DEBUG    | wait_and_find_element:126 | ✓ Element found: name='email'
+2025-10-10 18:29:51 | DEBUG    | safe_send_keys:185 | Sending keys to 'Email field'
+2025-10-10 18:29:51 | DEBUG    | safe_send_keys:190 | ✓ Cleared existing text in 'Email field'
+2025-10-10 18:29:51 | INFO     | safe_send_keys:198 | ✓ Keys sent to 'Email field': test@example.com
+2025-10-10 18:29:51 | DEBUG    | wait_and_find_element:114 | Waiting for element: name='password' (condition: visible)
+2025-10-10 18:29:51 | DEBUG    | wait_and_find_element:126 | ✓ Element found: name='password'
+2025-10-10 18:29:51 | DEBUG    | safe_send_keys:185 | Sending keys to 'Password field'
+2025-10-10 18:29:51 | DEBUG    | safe_send_keys:190 | ✓ Cleared existing text in 'Password field'
+2025-10-10 18:29:51 | INFO     | safe_send_keys:198 | ✓ Keys sent to 'Password field': ********
+2025-10-10 18:29:51 | INFO     | take_screenshot:103 | ✓ Screenshot saved: test_screenshots/02_credentials_entered_20251010_182951.png
+2025-10-10 18:29:51 | INFO     | test_login_flow:305 | 
+2025-10-10 18:29:51 | INFO     | test_login_flow:306 | ➤ STEP 3: Submit Login Form
+2025-10-10 18:29:51 | DEBUG    | test_login_flow:310 |   ├─ URL before submit: https://portfolioohub.vercel.app/login
+2025-10-10 18:29:51 | DEBUG    | wait_and_find_element:114 | Waiting for element: xpath='//button[@type='submit']' (condition: clickable)
+2025-10-10 18:29:51 | DEBUG    | wait_and_find_element:126 | ✓ Element found: xpath='//button[@type='submit']'
+2025-10-10 18:29:51 | DEBUG    | safe_click:141 | Attempting to click 'Login submit button' (attempt 1/3)
+2025-10-10 18:29:54 | INFO     | safe_click:149 | ✓ Successfully clicked: Login submit button
+2025-10-10 18:29:54 | INFO     | test_login_flow:318 | 
+2025-10-10 18:29:54 | INFO     | test_login_flow:319 | ➤ STEP 4: Wait for Authentication Response
+2025-10-10 18:29:54 | INFO     | test_login_flow:320 |   ├─ Waiting 3 seconds for server response...
+2025-10-10 18:29:57 | INFO     | test_login_flow:324 |   ├─ URL after submit: https://portfolioohub.vercel.app/home
+2025-10-10 18:29:57 | INFO     | test_login_flow:325 |   └─ Page title: Home
+2025-10-10 18:29:57 | INFO     | take_screenshot:103 | ✓ Screenshot saved: test_screenshots/03_post_login_state_20251010_182957.png
+2025-10-10 18:29:57 | INFO     | test_login_flow:330 | 
+2025-10-10 18:29:57 | INFO     | test_login_flow:331 | ➤ STEP 5: Validate Login Outcome (Assertion Check)
+2025-10-10 18:29:57 | INFO     | test_login_flow:332 |   ├─ Assertion: 'home' in URL (success) OR 'Invalid' in page (failure)
+2025-10-10 18:29:57 | INFO     | test_login_flow:336 |   ├─ Check 1: 'home' in URL? True
+2025-10-10 18:29:57 | INFO     | test_login_flow:341 |   ├─ Check 2: 'Invalid' in page source? False
+2025-10-10 18:29:57 | INFO     | test_login_flow:344 | 
+2025-10-10 18:29:57 | INFO     | test_login_flow:345 | ➤ STEP 6: Determine Test Outcome
+2025-10-10 18:29:57 | INFO     | test_login_flow:349 |   ├─ Outcome: LOGIN SUCCESSFUL
+2025-10-10 18:29:57 | INFO     | test_login_flow:350 |   ├─ Evidence: URL contains 'home'
+2025-10-10 18:29:57 | INFO     | test_login_flow:351 |   ├─ Current URL: https://portfolioohub.vercel.app/home
+2025-10-10 18:29:57 | INFO     | test_login_flow:352 |   └─ Assertion: ✓ PASSED
+2025-10-10 18:29:57 | INFO     | take_screenshot:103 | ✓ Screenshot saved: test_screenshots/04_login_success_20251010_182957.png
+2025-10-10 18:29:57 | INFO     | teardown:419 | 
+2025-10-10 18:29:57 | INFO     | teardown:420 | --------------------------------------------------------------------------------
+2025-10-10 18:29:57 | INFO     | teardown:421 | TEARDOWN: Cleaning up resources
+2025-10-10 18:29:57 | INFO     | teardown:422 | --------------------------------------------------------------------------------
+2025-10-10 18:29:57 | INFO     | teardown:430 | ✓ Final URL: https://portfolioohub.vercel.app/home
+2025-10-10 18:29:57 | INFO     | teardown:431 | ✓ Final page title: Home
+2025-10-10 18:29:57 | INFO     | take_screenshot:103 | ✓ Screenshot saved: test_screenshots/05_final_state_20251010_182957.png
+2025-10-10 18:29:57 | INFO     | teardown:439 | ⚙ Closing browser...
+2025-10-10 18:29:59 | INFO     | teardown:441 | ✓ Browser closed successfully
+2025-10-10 18:29:59 | INFO     | teardown:448 | 
+2025-10-10 18:29:59 | INFO     | teardown:449 | ================================================================================
+2025-10-10 18:29:59 | INFO     | teardown:450 | TEST EXECUTION SUMMARY
+2025-10-10 18:29:59 | INFO     | teardown:451 | ================================================================================
+2025-10-10 18:29:59 | INFO     | teardown:454 | Result: ✓✓✓ LOGIN SUCCESSFUL ✓✓✓
+2025-10-10 18:29:59 | INFO     | teardown:455 | Status: User authenticated and redirected to home page
+2025-10-10 18:29:59 | INFO     | teardown:466 | ================================================================================
+2025-10-10 18:29:59 | INFO     | teardown:471 | 📄 Detailed logs saved to: C:\Users\Vedant\Desktop\STQA-FA2\test_logs\login_test_20251010_182948.log
+2025-10-10 18:29:59 | INFO     | teardown:472 | 📷 Screenshots saved to: test_screenshots/

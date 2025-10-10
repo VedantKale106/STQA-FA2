@@ -1,0 +1,82 @@
+2025-10-10 18:25:02 | INFO     | setup:211 | ======================================================================
+2025-10-10 18:25:02 | INFO     | setup:212 | STARTING TEST EXECUTION - Portfolio Hub Automation
+2025-10-10 18:25:02 | INFO     | setup:213 | ======================================================================
+2025-10-10 18:25:02 | INFO     | setup:216 | ⚙ Setting up WebDriver...
+2025-10-10 18:25:05 | INFO     | setup:236 | ✓ WebDriver initialized successfully
+2025-10-10 18:25:05 | INFO     | setup:237 | ✓ Browser: chrome 141.0.7390.76
+2025-10-10 18:25:05 | INFO     | test_login:248 | 
+2025-10-10 18:25:05 | INFO     | test_login:249 | ----------------------------------------------------------------------
+2025-10-10 18:25:05 | INFO     | test_login:250 | TEST 1: Login Functionality
+2025-10-10 18:25:05 | INFO     | test_login:251 | ----------------------------------------------------------------------
+2025-10-10 18:25:05 | INFO     | test_login:255 | ➤ Navigating to: https://portfolioohub.vercel.app/login
+2025-10-10 18:25:06 | INFO     | test_login:257 | ✓ Current URL: https://portfolioohub.vercel.app/login
+2025-10-10 18:25:08 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/login_page_loaded_20251010_182508.png
+2025-10-10 18:25:08 | INFO     | test_login:264 | ➤ Locating email field...
+2025-10-10 18:25:08 | DEBUG    | wait_and_find_element:123 | Waiting for element: name='email' (condition: visible)
+2025-10-10 18:25:08 | DEBUG    | wait_and_find_element:136 | ✓ Element found: name='email'
+2025-10-10 18:25:08 | DEBUG    | safe_send_keys:189 | Sending keys to 'Email field'
+2025-10-10 18:25:08 | INFO     | safe_send_keys:192 | ✓ Keys sent to 'Email field': john@gmail.com
+2025-10-10 18:25:08 | INFO     | test_login:271 | ➤ Locating password field...
+2025-10-10 18:25:08 | DEBUG    | wait_and_find_element:123 | Waiting for element: name='password' (condition: visible)
+2025-10-10 18:25:08 | DEBUG    | wait_and_find_element:136 | ✓ Element found: name='password'
+2025-10-10 18:25:08 | DEBUG    | safe_send_keys:189 | Sending keys to 'Password field'
+2025-10-10 18:25:08 | INFO     | safe_send_keys:192 | ✓ Keys sent to 'Password field': john
+2025-10-10 18:25:08 | INFO     | test_login:278 | ➤ Locating login button...
+2025-10-10 18:25:08 | DEBUG    | wait_and_find_element:123 | Waiting for element: xpath='//button[@type='submit']' (condition: clickable)
+2025-10-10 18:25:08 | DEBUG    | wait_and_find_element:136 | ✓ Element found: xpath='//button[@type='submit']'
+2025-10-10 18:25:09 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/before_login_submit_20251010_182508.png
+2025-10-10 18:25:09 | DEBUG    | safe_click:151 | Attempting to click 'Login button' (attempt 1/3)
+2025-10-10 18:25:15 | INFO     | safe_click:159 | ✓ Successfully clicked: Login button
+2025-10-10 18:25:15 | INFO     | test_login:286 | ➤ Waiting for login to complete...
+2025-10-10 18:25:18 | INFO     | test_login:291 | ✓ Post-login URL: https://portfolioohub.vercel.app/home
+2025-10-10 18:25:18 | INFO     | test_login:294 | ✓ LOGIN TEST PASSED: Successfully logged in
+2025-10-10 18:25:18 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/login_success_20251010_182518.png
+2025-10-10 18:25:18 | INFO     | test_contact_form:317 | 
+2025-10-10 18:25:18 | INFO     | test_contact_form:318 | ----------------------------------------------------------------------
+2025-10-10 18:25:18 | INFO     | test_contact_form:319 | TEST 2: Contact Form Submission
+2025-10-10 18:25:18 | INFO     | test_contact_form:320 | ----------------------------------------------------------------------
+2025-10-10 18:25:18 | INFO     | test_contact_form:324 | ➤ Navigating to: https://portfolioohub.vercel.app/contact
+2025-10-10 18:25:18 | INFO     | test_contact_form:326 | ✓ Current URL: https://portfolioohub.vercel.app/contact
+2025-10-10 18:25:20 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/contact_page_loaded_20251010_182520.png
+2025-10-10 18:25:20 | INFO     | test_contact_form:333 | ➤ Locating name field...
+2025-10-10 18:25:20 | DEBUG    | wait_and_find_element:123 | Waiting for element: name='name' (condition: visible)
+2025-10-10 18:25:20 | DEBUG    | wait_and_find_element:136 | ✓ Element found: name='name'
+2025-10-10 18:25:20 | DEBUG    | safe_send_keys:189 | Sending keys to 'Name field'
+2025-10-10 18:25:21 | INFO     | safe_send_keys:192 | ✓ Keys sent to 'Name field': Contact Test User
+2025-10-10 18:25:21 | INFO     | test_contact_form:340 | ➤ Locating email field...
+2025-10-10 18:25:21 | DEBUG    | wait_and_find_element:123 | Waiting for element: name='email' (condition: visible)
+2025-10-10 18:25:21 | DEBUG    | wait_and_find_element:136 | ✓ Element found: name='email'
+2025-10-10 18:25:21 | DEBUG    | safe_send_keys:189 | Sending keys to 'Email field'
+2025-10-10 18:25:21 | INFO     | safe_send_keys:192 | ✓ Keys sent to 'Email field': contactuser@example....
+2025-10-10 18:25:21 | INFO     | test_contact_form:347 | ➤ Locating message field...
+2025-10-10 18:25:21 | DEBUG    | wait_and_find_element:123 | Waiting for element: name='message' (condition: visible)
+2025-10-10 18:25:21 | DEBUG    | wait_and_find_element:136 | ✓ Element found: name='message'
+2025-10-10 18:25:21 | DEBUG    | safe_send_keys:189 | Sending keys to 'Message field'
+2025-10-10 18:25:21 | INFO     | safe_send_keys:192 | ✓ Keys sent to 'Message field': This is an automatio...
+2025-10-10 18:25:21 | INFO     | test_contact_form:358 | ➤ Locating submit button...
+2025-10-10 18:25:21 | DEBUG    | wait_and_find_element:123 | Waiting for element: xpath='//button[@type='submit']' (condition: clickable)
+2025-10-10 18:25:21 | DEBUG    | wait_and_find_element:136 | ✓ Element found: xpath='//button[@type='submit']'
+2025-10-10 18:25:21 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/before_contact_submit_20251010_182521.png
+2025-10-10 18:25:21 | DEBUG    | safe_click:151 | Attempting to click 'Submit button' (attempt 1/3)
+2025-10-10 18:25:24 | INFO     | safe_click:159 | ✓ Successfully clicked: Submit button
+2025-10-10 18:25:24 | INFO     | test_contact_form:366 | ➤ Waiting for form submission...
+2025-10-10 18:25:27 | INFO     | test_contact_form:380 | ✓ CONTACT FORM TEST PASSED: Found success indicator 'success'
+2025-10-10 18:25:27 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/contact_form_success_20251010_182527.png
+2025-10-10 18:25:27 | INFO     | run:452 | 
+2025-10-10 18:25:27 | INFO     | run:453 | ======================================================================
+2025-10-10 18:25:27 | INFO     | run:454 | TEST SUMMARY
+2025-10-10 18:25:27 | INFO     | run:455 | ======================================================================
+2025-10-10 18:25:27 | INFO     | run:456 | Login Test: ✓ PASSED
+2025-10-10 18:25:27 | INFO     | run:457 | Contact Form Test: ✓ PASSED
+2025-10-10 18:25:27 | INFO     | run:458 | ======================================================================
+2025-10-10 18:25:27 | INFO     | teardown:410 | 
+2025-10-10 18:25:27 | INFO     | teardown:411 | ----------------------------------------------------------------------
+2025-10-10 18:25:27 | INFO     | teardown:412 | TEARDOWN: Cleaning up resources
+2025-10-10 18:25:27 | INFO     | teardown:413 | ----------------------------------------------------------------------
+2025-10-10 18:25:27 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/final_state_20251010_182527.png
+2025-10-10 18:25:27 | INFO     | teardown:421 | ⚙ Closing browser...
+2025-10-10 18:25:29 | INFO     | teardown:423 | ✓ Browser closed successfully
+2025-10-10 18:25:29 | INFO     | teardown:430 | 
+2025-10-10 18:25:29 | INFO     | teardown:431 | ======================================================================
+2025-10-10 18:25:29 | INFO     | teardown:433 | TEST EXECUTION COMPLETED: ✓ ALL TESTS PASSED
+2025-10-10 18:25:29 | INFO     | teardown:436 | ======================================================================

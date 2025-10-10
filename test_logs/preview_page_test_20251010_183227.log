@@ -1,0 +1,91 @@
+2025-10-10 18:32:27 | INFO     | setup:233 | ================================================================================
+2025-10-10 18:32:27 | INFO     | setup:234 | STARTING TEST EXECUTION - Login & Preview Page Test
+2025-10-10 18:32:27 | INFO     | setup:235 | ================================================================================
+2025-10-10 18:32:27 | INFO     | setup:238 | ⚙ Setting up WebDriver...
+2025-10-10 18:32:29 | INFO     | setup:262 | ✓ WebDriver initialized successfully
+2025-10-10 18:32:29 | INFO     | setup:263 | ✓ Browser: chrome 141.0.7390.76
+2025-10-10 18:32:29 | INFO     | setup:264 | ✓ Window size: 1552x832
+2025-10-10 18:32:29 | INFO     | test_login:275 | 
+2025-10-10 18:32:29 | INFO     | test_login:276 | --------------------------------------------------------------------------------
+2025-10-10 18:32:29 | INFO     | test_login:277 | PREREQUISITE TEST: Login Authentication
+2025-10-10 18:32:29 | INFO     | test_login:278 | --------------------------------------------------------------------------------
+2025-10-10 18:32:29 | INFO     | test_login:282 | ➤ Navigating to: https://portfolioohub.vercel.app/login
+2025-10-10 18:32:29 | INFO     | test_login:284 | ✓ Page loaded - URL: https://portfolioohub.vercel.app/login
+2025-10-10 18:32:29 | INFO     | test_login:285 | ✓ Page title: Login
+2025-10-10 18:32:29 | DEBUG    | wait_for_page_load:210 | Waiting for page to load completely...
+2025-10-10 18:32:29 | DEBUG    | wait_for_page_load:213 | ✓ Page load complete
+2025-10-10 18:32:31 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/01_login_page_loaded_20251010_183230.png
+2025-10-10 18:32:31 | INFO     | test_login:293 | ➤ Filling login credentials...
+2025-10-10 18:32:31 | INFO     | test_login:294 |   ├─ Email: john@gmail.com
+2025-10-10 18:32:31 | INFO     | test_login:295 |   └─ Password: ****
+2025-10-10 18:32:31 | DEBUG    | wait_and_find_element:115 | Waiting for element: name='email' (condition: visible)
+2025-10-10 18:32:31 | DEBUG    | wait_and_find_element:127 | ✓ Element found: name='email'
+2025-10-10 18:32:31 | DEBUG    | safe_send_keys:186 | Sending keys to 'Email field'
+2025-10-10 18:32:31 | DEBUG    | safe_send_keys:191 | ✓ Cleared existing text in 'Email field'
+2025-10-10 18:32:31 | INFO     | safe_send_keys:199 | ✓ Keys sent to 'Email field': john@gmail.com
+2025-10-10 18:32:31 | DEBUG    | wait_and_find_element:115 | Waiting for element: name='password' (condition: visible)
+2025-10-10 18:32:31 | DEBUG    | wait_and_find_element:127 | ✓ Element found: name='password'
+2025-10-10 18:32:31 | DEBUG    | safe_send_keys:186 | Sending keys to 'Password field'
+2025-10-10 18:32:31 | DEBUG    | safe_send_keys:191 | ✓ Cleared existing text in 'Password field'
+2025-10-10 18:32:31 | INFO     | safe_send_keys:199 | ✓ Keys sent to 'Password field': ********
+2025-10-10 18:32:31 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/02_login_form_filled_20251010_183231.png
+2025-10-10 18:32:31 | INFO     | test_login:312 | ➤ Submitting login form...
+2025-10-10 18:32:31 | DEBUG    | wait_and_find_element:115 | Waiting for element: xpath='//button[@type='submit']' (condition: clickable)
+2025-10-10 18:32:31 | DEBUG    | wait_and_find_element:127 | ✓ Element found: xpath='//button[@type='submit']'
+2025-10-10 18:32:31 | DEBUG    | safe_click:142 | Attempting to click 'Login submit button' (attempt 1/3)
+2025-10-10 18:32:33 | INFO     | safe_click:150 | ✓ Successfully clicked: Login submit button
+2025-10-10 18:32:33 | INFO     | test_login:323 | ➤ Waiting for authentication...
+2025-10-10 18:32:35 | DEBUG    | wait_for_page_load:210 | Waiting for page to load completely...
+2025-10-10 18:32:35 | DEBUG    | wait_for_page_load:213 | ✓ Page load complete
+2025-10-10 18:32:35 | INFO     | test_login:329 | ✓ URL before login: https://portfolioohub.vercel.app/login
+2025-10-10 18:32:35 | INFO     | test_login:330 | ✓ URL after login: https://portfolioohub.vercel.app/home
+2025-10-10 18:32:36 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/03_post_login_state_20251010_183235.png
+2025-10-10 18:32:36 | INFO     | test_login:336 | ✓ LOGIN SUCCESSFUL: Redirected from login page
+2025-10-10 18:32:36 | INFO     | test_preview_page:371 | 
+2025-10-10 18:32:36 | INFO     | test_preview_page:372 | --------------------------------------------------------------------------------
+2025-10-10 18:32:36 | INFO     | test_preview_page:373 | MAIN TEST: Preview Page Content Validation
+2025-10-10 18:32:36 | INFO     | test_preview_page:374 | --------------------------------------------------------------------------------
+2025-10-10 18:32:36 | INFO     | test_preview_page:378 | ➤ Navigating to: https://portfolioohub.vercel.app/preview
+2025-10-10 18:32:36 | INFO     | test_preview_page:380 | ✓ Page loaded - URL: https://portfolioohub.vercel.app/preview
+2025-10-10 18:32:36 | INFO     | test_preview_page:381 | ✓ Page title: John Doe - Shinobi Portfolio
+2025-10-10 18:32:36 | INFO     | test_preview_page:384 | ➤ Waiting for preview page to load completely...
+2025-10-10 18:32:39 | DEBUG    | wait_for_page_load:210 | Waiting for page to load completely...
+2025-10-10 18:32:39 | DEBUG    | wait_for_page_load:213 | ✓ Page load complete
+2025-10-10 18:32:39 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/04_preview_page_loaded_20251010_183239.png
+2025-10-10 18:32:39 | INFO     | test_preview_page:393 | ✓ Successfully navigated to preview page
+2025-10-10 18:32:39 | INFO     | test_preview_page:403 | 
+2025-10-10 18:32:39 | INFO     | test_preview_page:404 | ➤ ASSERTION CHECK: Validating page content
+2025-10-10 18:32:39 | INFO     | test_preview_page:405 |   ├─ Assertion: 'Resume' OR 'profile' in page source
+2025-10-10 18:32:39 | INFO     | test_preview_page:409 |   ├─ Page source length: 11817 characters
+2025-10-10 18:32:39 | INFO     | test_preview_page:415 | 
+2025-10-10 18:32:39 | INFO     | test_preview_page:416 |   Content Search Results:
+2025-10-10 18:32:39 | INFO     | test_preview_page:417 |   ├─ Search for 'Resume': ✗ NOT FOUND
+2025-10-10 18:32:39 | INFO     | test_preview_page:418 |   └─ Search for 'profile': ✓ FOUND
+2025-10-10 18:32:39 | INFO     | test_preview_page:427 |      ↳ 'profile' appears 5 time(s)
+2025-10-10 18:32:39 | INFO     | test_preview_page:430 | 
+2025-10-10 18:32:39 | INFO     | test_preview_page:431 | ➤ TEST OUTCOME:
+2025-10-10 18:32:39 | INFO     | test_preview_page:443 |   ├─ Status: ✓ PASSED
+2025-10-10 18:32:39 | INFO     | test_preview_page:444 |   ├─ Content found: profile
+2025-10-10 18:32:39 | INFO     | test_preview_page:445 |   └─ Assertion: ✓ VALIDATED
+2025-10-10 18:32:39 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/05_preview_content_validated_20251010_183239.png
+2025-10-10 18:32:39 | INFO     | teardown:501 | 
+2025-10-10 18:32:39 | INFO     | teardown:502 | --------------------------------------------------------------------------------
+2025-10-10 18:32:39 | INFO     | teardown:503 | TEARDOWN: Cleaning up resources
+2025-10-10 18:32:39 | INFO     | teardown:504 | --------------------------------------------------------------------------------
+2025-10-10 18:32:39 | INFO     | teardown:512 | ✓ Final URL: https://portfolioohub.vercel.app/preview
+2025-10-10 18:32:39 | INFO     | teardown:513 | ✓ Final page title: John Doe - Shinobi Portfolio
+2025-10-10 18:32:39 | INFO     | take_screenshot:104 | ✓ Screenshot saved: test_screenshots/06_final_state_20251010_183239.png
+2025-10-10 18:32:39 | INFO     | teardown:521 | ⚙ Closing browser...
+2025-10-10 18:32:42 | INFO     | teardown:523 | ✓ Browser closed successfully
+2025-10-10 18:32:42 | INFO     | teardown:530 | 
+2025-10-10 18:32:42 | INFO     | teardown:531 | ================================================================================
+2025-10-10 18:32:42 | INFO     | teardown:532 | TEST EXECUTION SUMMARY
+2025-10-10 18:32:42 | INFO     | teardown:533 | ================================================================================
+2025-10-10 18:32:42 | INFO     | teardown:534 | Prerequisite - Login:            ✓ PASSED
+2025-10-10 18:32:42 | INFO     | teardown:537 | Main Test - Preview Page:        ✓ PASSED
+2025-10-10 18:32:42 | INFO     | teardown:538 | Content Validated:               'profile' found
+2025-10-10 18:32:42 | INFO     | teardown:543 | --------------------------------------------------------------------------------
+2025-10-10 18:32:42 | INFO     | teardown:544 | Overall Status:                  ✓✓✓ ALL TESTS PASSED ✓✓✓
+2025-10-10 18:32:42 | INFO     | teardown:545 | ================================================================================
+2025-10-10 18:32:42 | INFO     | teardown:550 | 📄 Detailed logs saved to: C:\Users\Vedant\Desktop\STQA-FA2\test_logs\preview_page_test_20251010_183227.log
+2025-10-10 18:32:42 | INFO     | teardown:551 | 📷 Screenshots saved to: test_screenshots/
